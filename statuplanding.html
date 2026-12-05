@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StudyBuddy – Plan Your Semester</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fbf6ee;
+  color: #4b4036;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+nav {
+  background: #ecdcc2;
+  border-bottom: 2px solid #5a4a3c;
+  padding: 12px 0;
+}
+
+nav .wrap {
+  text-align: center;
+}
+
+.logo {
+  color: #4b4036;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  margin: 0 8px;
+}
+
+nav a {
+  color: #4b4036;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: #f3e3cc;
+  border-bottom: 2px solid #5a4a3c;
+  padding: 70px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin: 0 0 12px;
+}
+
+.hero p {
+  color: #7a6d60;
+  margin: 0 auto 25px;
+  max-width: 520px;
+}
+
+.btn {
+  background: #fbefc9;
+  border: 2px solid #5a4a3c;
+  border-radius: 6px;
+  color: #4b4036;
+  cursor: pointer;
+  display: inline-block;
+  font-size: 16px;
+  padding: 10px 24px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #f6e4dc;
+}
+
+section {
+  padding: 50px 0;
+}
+
+h2 {
+  font-size: 28px;
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+.sub {
+  color: #7a6d60;
+  margin: 0 0 30px;
+  text-align: center;
+}
+
+.features {
+  text-align: center;
+}
+
+.box {
+  background: #dfe6d3;
+  border: 2px solid #5a4a3c;
+  border-radius: 6px;
+  display: inline-block;
+  margin: 8px;
+  padding: 18px;
+  text-align: left;
+  vertical-align: top;
+  width: 260px;
+}
+
+.box h3 {
+  margin: 0 0 6px;
+}
+
+.box p {
+  color: #7a6d60;
+  margin: 0;
+}
+
+.b2 {
+  background: #f6e4dc;
+}
+
+.b3 {
+  background: #fbefc9;
+}
+
+.alt {
+  background: #dfe6d3;
+  border-top: 2px solid #5a4a3c;
+  border-bottom: 2px solid #5a4a3c;
+}
+
+.steps {
+  margin: 0 auto;
+  max-width: 560px;
+}
+
+.steps li {
+  margin-bottom: 10px;
+}
+
+.team {
+  text-align: center;
+}
+
+.person {
+  background: #ecdcc2;
+  border: 2px solid #5a4a3c;
+  border-radius: 6px;
+  display: inline-block;
+  margin: 8px;
+  min-width: 170px;
+  padding: 14px 20px;
+  text-align: center;
+}
+
+.person small {
+  color: #7a6d60;
+}
+
+form {
+  margin: 0 auto;
+  max-width: 460px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input,
+textarea {
+  background: #fbf6ee;
+  border: 2px solid #5a4a3c;
+  border-radius: 4px;
+  color: #4b4036;
+  font-size: 16px;
+  padding: 8px;
+  width: 100%;
+}
+
+form .btn {
+  margin-top: 12px;
+}
+
+footer {
+  background: #ecdcc2;
+  border-top: 2px solid #5a4a3c;
+  color: #7a6d60;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a,
+.btn,
+.box,
+.person,
+input,
+textarea {
+  transition: 0.25s ease;
+}
+
+.hero h1 {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.hero p {
+  animation: fade-up 0.7s 0.12s ease-out both;
+}
+
+.hero .btn {
+  animation: fade-up 0.7s 0.24s ease-out both;
+}
+
+.box:hover,
+.person:hover {
+  transform: translateY(-5px);
+  box-shadow: 4px 5px 0 #5a4a3c;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 3px 4px 0 #5a4a3c;
+}
+
+.btn:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+nav a {
+  transition: color 0.25s ease;
+}
+
+nav a:hover {
+  color: #8b5e34;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #8b5e34;
+  outline: 3px solid #ecdcc2;
+  background: #fffdf8;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">StudyBuddy</a>
+    <ul>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Plan your semester without the stress</h1>
+    <p>StudyBuddy keeps your classes, deadlines and exams in one simple place, so you can stop forgetting assignments.</p>
+    <a class="btn" href="#contact">Join the waitlist</a>
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <h2>What it does</h2>
+    <p class="sub">Three things we think every student needs.</p>
+    <div class="features">
+      <div class="box b1">
+        <h3>Deadline calendar</h3>
+        <p>Add assignments and labs once. We show what is due this week first.</p>
+      </div>
+      <div class="box b2">
+        <h3>Simple to-do lists</h3>
+        <p>Break big projects into small tasks and tick them off as you go.</p>
+      </div>
+      <div class="box b3">
+        <h3>Study reminders</h3>
+        <p>Get a nudge before exams, not after you have already missed them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">It only takes a few minutes to set up.</p>
+    <ol class="steps">
+      <li>Create a free account with your college email.</li>
+      <li>Add your subjects and timetable.</li>
+      <li>Enter your deadlines and exam dates.</li>
+      <li>Check your dashboard every morning.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt" id="team">
+  <div class="wrap">
+    <h2>Our team</h2>
+    <p class="sub">We are first year engineering students trying to fix our own problem.</p>
+    <div class="team">
+      <div class="person"><strong>Hussain</strong><br><small>Frontend and design</small></div>
+      <div class="person"><strong>Rakesh</strong><br><small>Backend and database</small></div>
+      <div class="person"><strong>Sravya</strong><br><small>Testing and ideas</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Join the waitlist</h2>
+    <p class="sub">Leave your email and we will tell you when we launch.</p>
+    <form action="mailto:hello@studybuddy.example" method="post" enctype="text/plain">
+      <div>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name">
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@college.edu">
+      </div>
+      <div>
+        <label for="msg">Message (optional)</label>
+        <textarea id="msg" name="message" rows="3" placeholder="Any feature you want?"></textarea>
+      </div>
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  by the StudyBuddy team · A college project that became a startup
+  <br>© 2026 StudyBuddy. All rights reserved.
+</footer>
+
+</body>
+</html>
